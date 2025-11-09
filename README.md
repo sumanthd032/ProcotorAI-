@@ -10,22 +10,22 @@ This repository contains the full-stack web application for managing, taking, an
 
 ---
 
-## ✨ Core Features
+## Core Features
 
-### 🤖 AI Proctoring Agent (Python Client)
+### AI Proctoring Agent (Python Client)
 - **Dual Attention Model:** Correlates head pose (MediaPipe) with voice activity (VAD) to reduce false positives from innocent glances.  
 - **Ambient Environment Detection:** Uses YOLOv8 to detect unauthorized objects like mobile phones, open books, or additional people in the room.  
 - **Micro Gesture Analysis:** Employs MediaPipe Holistic to track hand-to-face gestures or movements suggesting the use of a hidden earpiece or device.  
 - **Cognitive Load Meter:** Estimates student stress and confusion by analyzing biometric proxies like blink rate (EAR) and facial expressions.  
 - **Adaptive Fairness Mode:** Calibrates AI sensitivity at startup based on ambient lighting and webcam quality to ensure fairness.
 
-### 💻 Web Portal (React Frontend)
+### Web Portal (React Frontend)
 - **Dual Authentication:** Secure login and registration for two distinct user types: *Admin* (Exam Creator) and *Student* (Exam Taker).  
 - **Admin Dashboard:** Admins can create new exams, view all exams, and assign specific exams to registered students.  
 - **Student Dashboard:** Students see a clean list of only the exams they have been assigned.  
 - **Web-Based Proctoring:** Automatically detects tab-switching and loss of browser focus, logging these events to the backend.
 
-### 🚀 Backend & Reporting (Flask API)
+### Backend & Reporting (Flask API)
 - **Secure REST API:** Endpoints for user auth, exam creation/assignment, and data logging.  
 - **Consolidated Event Logging:** A single API endpoint (`/log_data`) receives alerts from both the AI Agent and frontend.  
 - **Admin Session Review:** Admins can view all completed proctoring sessions for any given exam.  
@@ -33,7 +33,7 @@ This repository contains the full-stack web application for managing, taking, an
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |------------|-------------|
@@ -44,14 +44,14 @@ This repository contains the full-stack web application for managing, taking, an
 
 ---
 
-## 🚀 Getting Started (Local Development)
+## Getting Started (Local Development)
 
 ### Prerequisites
 - Node.js (v18+)
 - Python (v3.9+)
 - pip virtual environment (Recommended)
 
-### 1️⃣ Backend Setup
+### Backend Setup
 ```bash
 cd backend
 python -m venv venv
@@ -61,7 +61,7 @@ python api/app.py
 ```
 Backend runs at: **http://127.0.0.1:5000**
 
-### 2️⃣ Frontend Setup
+### Frontend Setup
 ```bash
 cd frontend
 npm install
@@ -70,7 +70,7 @@ npm run dev
 Frontend runs at: **http://localhost:5173**  
 Ensure API URLs in your `.jsx` files point to `http://127.0.0.1:5000`.
 
-### 3️⃣ Client-Agent Setup
+### Client-Agent Setup
 ```bash
 cd client-agent
 python main.py --username student1 --exam_id 1
@@ -78,7 +78,7 @@ python main.py --username student1 --exam_id 1
 
 ---
 
-## 📋 How to Use (Local Test Flow)
+## How to Use (Local Test Flow)
 
 1. **Register Accounts**
    - Admin: `admin / password`
@@ -97,6 +97,3 @@ python main.py --username student1 --exam_id 1
 4. **Submit & Review**
    - Admin → View Sessions → Download PDF Report.
 
----
-
-© 2025 ProctorAI+. All rights reserved.
